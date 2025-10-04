@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Dhanush S</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin:0;
+        padding:0;
+        background:#f9fafb;
+        color:#1f2937;
+    }
+    header {
+        background:#2563eb;
+        color:white;
+        padding:15px 30px;
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header nav a {
+        color:white;
+        margin-left:20px;
+        text-decoration:none;
+        font-weight:500;
+        transition:0.3s;
+    }
+    header nav a:hover {
+        text-decoration:underline;
+    }
+    .section {
+        max-width:1100px;
+        margin:50px auto;
+        padding:0 20px;
+        text-align:center;
+    }
+    .section h2 {
+        font-size:2rem;
+        margin-bottom:30px;
+        color:#111827;
+    }
+    .projects-grid {
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+        gap:20px;
+    }
+    .project-card {
+        background:white;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        transition:0.3s;
+        text-align:left;
+        cursor:pointer;
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+        min-height:180px;
+    }
+    .project-card:hover {
+        transform:translateY(-5px);
+        box-shadow:0 8px 16px rgba(0,0,0,0.15);
+    }
+    .project-card h3 {
+        margin-top:0;
+        color:#1e3a8a;
+    }
+    .project-card p {
+        color:#475569;
+        flex-grow:1;
+    }
+    .project-card a {
+        margin-top:15px;
+        padding:10px 15px;
+        background:#2563eb;
+        color:white;
+        border-radius:6px;
+        text-decoration:none;
+        font-weight:500;
+        transition:0.3s;
+        text-align:center;
+    }
+    .project-card a:hover {
+        background:#1e40af;
+    }
+    .footer {
+        background:#111827;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:50px;
+    }
+    .footer a {
+        color:#facc15;
+        text-decoration:none;
+    }
+    @media (max-width:768px) {
+        .section h2 {
+            font-size:1.6rem;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<header>
+    <div class="logo"><h2>Dhanush S</h2></div>
+    <nav>
+        <a href="https://dhanushit.netlify.app/" target="_blank">Portfolio</a>
+        <a href="todo.html">To-Do</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- Projects Section -->
+<section class="section">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card" onclick="window.open('https://dhanushit.netlify.app/', '_blank')">
+            <h3>Personal Portfolio</h3>
+            <p>Multi-page responsive portfolio website showcasing my skills, projects, and contact info.</p>
+            <a href="https://dhanushit.netlify.app/" target="_blank">View Project</a>
+        </div>
+        <div class="project-card" onclick="window.location.href='todo.html'">
+            <h3>To-Do List App</h3>
+            <p>Interactive note-taking app with local storage support for persistent task management.</p>
+            <a href="todo.html">View Project</a>
+        </div>
+        <div class="project-card" onclick="window.location.href='products.html'">
+            <h3>E-Commerce Products</h3>
+            <p>Dynamic product listing with filtering, sorting, and responsive design for all devices.</p>
+            <a href="products.html">View Project</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 Dhanush S — Full-Stack Developer | 
+    <a href="mailto:dhnaushsekar120@gmail.com">Email</a> • 
+    <a href="https://www.linkedin.com/in/dhanushbtechit/" target="_blank">LinkedIn</a>
+</footer>
+
+</body>
+</html>

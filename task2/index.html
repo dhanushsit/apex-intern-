@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - Intermediate Web Dev</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📧 Contact Form & Responsive Layout</h1>
+      <p>Task 2: HTML, CSS & JavaScript Practice</p>
+    </header>
+
+    <!-- Contact Form -->
+    <section class="form-section">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="message">Message:</label>
+        <textarea id="message" placeholder="Write your message..."></textarea>
+
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMsg"></p>
+    </section>
+
+    <!-- Responsive Layout (Flexbox + Grid) -->
+    <section class="layout-section">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="card">🌐 Web Development</div>
+        <div class="card">📱 App Development</div>
+        <div class="card">☁️ Cloud Solutions</div>
+        <div class="card">🤖 AI & ML</div>
+      </div>
+    </section>
+
+    <!-- DOM Manipulation Project -->
+    <section class="todo-section">
+      <h2>📝 To-Do List</h2>
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <button onclick="addTask()">Add Task</button>
+      <ul id="taskList"></ul>
+    </section>
+
+    <footer>
+      <p>© 2025 Task 2 Project | ApexPlanet Internship</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

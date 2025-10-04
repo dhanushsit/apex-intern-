@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Dhanush S</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<!-- External CSS -->
+<link rel="stylesheet" href="style.css">
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        margin:0;
+        padding:0;
+        background:#f9fafb;
+        color:#1f2937;
+    }
+    header {
+        background:#2563eb;
+        color:white;
+        padding:15px 30px;
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    header nav a {
+        color:white;
+        margin-left:20px;
+        text-decoration:none;
+        font-weight:500;
+    }
+    header nav a:hover {
+        text-decoration:underline;
+    }
+    .section {
+        max-width:1100px;
+        margin:50px auto;
+        padding:0 20px;
+    }
+    .section h2 {
+        text-align:center;
+        margin-bottom:30px;
+        font-size:2rem;
+        color:#111827;
+    }
+    .content {
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:30px;
+    }
+    .card {
+        background:white;
+        padding:20px;
+        border-radius:10px;
+        box-shadow:0 4px 8px rgba(0,0,0,0.1);
+        max-width:500px;
+        flex:1 1 300px;
+        transition:0.3s;
+    }
+    .card:hover {
+        transform:translateY(-5px);
+        box-shadow:0 8px 16px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+        color:#1e3a8a;
+    }
+    .footer {
+        background:#111827;
+        color:white;
+        text-align:center;
+        padding:20px;
+        margin-top:50px;
+    }
+    .footer a {
+        color:#facc15;
+        text-decoration:none;
+    }
+    @media (max-width:768px) {
+        .section h2 {
+            font-size:1.6rem;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Header / Navigation -->
+<header>
+    <div class="logo"><h2>Dhanush S</h2></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="todo.html">To-Do</a>
+        <a href="products.html">Products</a>
+    </nav>
+</header>
+
+<!-- About Section -->
+<section class="section">
+    <h2>About Me</h2>
+    <div class="content">
+        <div class="card">
+            <h3>Who I Am</h3>
+            <p>
+                I am <strong>Dhanush S</strong>, a passionate Full-Stack Developer specializing in Web Development. 
+                I thrive on building robust, scalable, and efficient digital solutions that solve real-world problems.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Skills & Expertise</h3>
+            <p>
+                My technical stack includes <strong>Python, Flutter, AI, HTML, CSS, JavaScript</strong>, and modern frameworks. 
+                I enjoy creating responsive, interactive, and user-friendly web applications.
+            </p>
+        </div>
+        <div class="card">
+            <h3>My Passion</h3>
+            <p>
+                I love tackling challenges like AI-driven applications, real-time data processing, and building dynamic web apps. 
+                Continuous learning and technology exploration are my motivators.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    © 2025 Dhanush S — Full-Stack Developer | 
+    <a href="mailto:dhnaushsekar120@gmail.com">Email</a> • 
+    <a href="https://www.linkedin.com/in/dhanushbtechit/" target="_blank">LinkedIn</a>
+</footer>
+
+</body>
+</html>
